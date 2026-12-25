@@ -10,7 +10,7 @@ Raise a lab rat into something the city regrets. Double-click `index.html` to pl
 - `js/engine.js` all the rules, no drawing
 - `js/creature.js` draws the rats, `js/art.js` draws icons, portraits and places
 - `js/ui.js` screens, `js/stage.js` lab scene, `js/map.js` world map, `js/battle.js` fights, `js/input.js` keyboard and controller, `js/audio.js` sounds
-- `css/style.css` the look, `assets/` pictures and fonts (Saira Condensed and Barlow, SIL Open Font License)
+- `css/style.css` the look, `assets/` pictures and fonts (Saira Condensed and Barlow, SIL Open Font License), `assets/music.js` the music by Monume from Pixabay
 
 ## Checks
 
