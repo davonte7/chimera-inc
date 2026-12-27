@@ -1,0 +1,4 @@
+# Small web pictures stay in normal git: LFS files cannot be pushed from public forks or served by GitHub Pages.
+*.webp -filter -diff -merge -text
+*.woff2 binary
+*.ico binary
